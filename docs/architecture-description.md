@@ -60,6 +60,10 @@ steps:
       htmlReportPath: index.html
 ```
 
+# Mockup
+
+![Mockup of Schemathesis reports on the pipeline run summary page](mockup.png)
+
 # Addtional Links
 
 - [Schemathesis - HTML Reports](https://schemathesis.readthedocs.io/en/stable/guides/html-report/)
