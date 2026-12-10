@@ -61,7 +61,6 @@ steps:
       coverageReportPath: schema-coverage.html
 ```
 
-
 # Addtional Links
 
 - [Schemathesis - HTML Reports](https://schemathesis.readthedocs.io/en/stable/guides/html-report/)
