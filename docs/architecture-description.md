@@ -30,14 +30,12 @@ Pipeline's run summary page.
 # Notes
 
 At least one of `htmlReportPath` and `coverageReportPath` must be set, otherwise the task errors.
-There are no default paths: setting an input is how a report is opted in. Absolute paths are used
-as-is. If a path is set but its file isn't found, the task warns. Only these two HTML reports are
-supported for now.
+There are no default paths: setting an input is how a report is opted in. If a path is set but its
+file isn't found, the task warns. Only these two HTML reports are supported for now. We may
+consider adding support for addtional report types in the future.
 
 The task only publishes reports. Pipeline pass/fail status comes from the Schemathesis step. Run
 this task with `condition: succeededOrFailed()` so reports are published when tests fail.
-
-We may consider adding support for addtional report types in the future.
 
 # Example
 
