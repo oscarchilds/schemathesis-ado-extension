@@ -49,7 +49,7 @@ steps:
       pip install schemathesis
       schemathesis run https://api.example.com/openapi.json \
         --report html \
-        --report-html-path $(Build.ArtifactStagingDirectory)/schemathesis/html
+        --report-html-path $(Build.ArtifactStagingDirectory)/schemathesis
     displayName: Run Schemathesis
 
   - task: PublishSchemathesisReport@1
@@ -58,7 +58,6 @@ steps:
     inputs:
       reportDirectory: $(Build.ArtifactStagingDirectory)/schemathesis
       htmlReportPath: index.html
-      coverageReportPath: schema-coverage.html
 ```
 
 # Addtional Links
