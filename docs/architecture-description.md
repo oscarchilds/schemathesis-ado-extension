@@ -15,7 +15,7 @@ There is no way to add Schemathesis reports this summary page.
 
 # Proposal
 
-A Azure DevOps Marketplace extension that provides a custom Task inside of an ADO Pipeline. This
+An Azure DevOps Marketplace extension that provides a custom Task inside of an ADO Pipeline. This
 task consumes some Schemathesis reports, and ensures they are presented for easy viewing on the
 Pipeline's run summary page.
 
