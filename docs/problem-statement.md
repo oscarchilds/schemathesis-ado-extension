@@ -21,19 +21,23 @@ Pipeline's run summary page.
 
 # Contract
 
-| Input                | Type   | Required | Default                | Description |
-| -------------------- | ------ | -------- | ---------------------- | ----------- |
-| `reportDirectory`    | string | yes      |                        | Base directory containing the Schemathesis reports. |
-| `htmlReportPath`     | string | no       | `html/index.html`      | Path to the Schemathesis HTML report, relative to `reportDirectory`. Published as its own tab on the run summary page. |
-| `coverageReportPath` | string | no       | `coverage/index.html`  | Path to the Schemathesis coverage HTML report, relative to `reportDirectory`. Published as its own tab on the run summary page. |
-
-Absolute paths for `htmlReportPath` and `coverageReportPath` are used as-is. Each report is skipped
-if its file isn't found. Only these two HTML reports are supported for now.
+| Input                | Type   | Required | Description |
+| -------------------- | ------ | -------- | ----------- |
+| `reportDirectory`    | string | yes      | Base directory containing the Schemathesis reports. |
+| `htmlReportPath`     | string | no       | Path to the Schemathesis HTML report, relative to `reportDirectory` (e.g. `index.html`). When set, published as its own tab on the run summary page. When unset, the report is not published. |
+| `coverageReportPath` | string | no       | Path to the Schemathesis coverage HTML report, relative to `reportDirectory` (e.g. `schema-coverage.html`). When set, published as its own tab on the run summary page. When unset, the report is not published. |
 
 # Notes
 
+At least one of `htmlReportPath` and `coverageReportPath` must be set, otherwise the task errors.
+There are no default paths: setting an input is how a report is opted in. Absolute paths are used
+as-is. If a path is set but its file isn't found, the task warns. Only these two HTML reports are
+supported for now.
+
 The task only publishes reports. Pipeline pass/fail status comes from the Schemathesis step. Run
 this task with `condition: succeededOrFailed()` so reports are published when tests fail.
+
+We may consider adding support for addtional report types in the future.
 
 # Example
 
@@ -53,4 +57,6 @@ steps:
     condition: succeededOrFailed()
     inputs:
       reportDirectory: $(Build.ArtifactStagingDirectory)/schemathesis
+      htmlReportPath: index.html
+      coverageReportPath: schema-coverage.html
 ```
