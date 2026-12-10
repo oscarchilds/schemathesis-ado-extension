@@ -60,3 +60,10 @@ steps:
       htmlReportPath: index.html
       coverageReportPath: schema-coverage.html
 ```
+
+
+# Addtional Links
+
+- [Schemathesis - HTML Reports](https://schemathesis.readthedocs.io/en/stable/guides/html-report/)
+- [Schemathesis - Schema Coverage](https://schemathesis.readthedocs.io/en/stable/guides/coverage/)
+- [Azure DevOps - Package and Publish Extensions](https://learn.microsoft.com/en-us/azure/devops/extend/publish/overview?view=azure-devops)
