@@ -11,14 +11,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/oscarchilds/schemathesis-ado-extension.git"
+    "url": "git+https://github.com/oscarchilds/schemathesis-report-publisher.git"
   },
   "keywords": [],
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/oscarchilds/schemathesis-ado-extension/issues"
+    "url": "https://github.com/oscarchilds/schemathesis-report-publisher/issues"
   },
-  "homepage": "https://github.com/oscarchilds/schemathesis-ado-extension#readme",
+  "homepage": "https://github.com/oscarchilds/schemathesis-report-publisher#readme",
   "dependencies": {
     "azure-devops-extension-sdk": "^5.0.0"
   },
