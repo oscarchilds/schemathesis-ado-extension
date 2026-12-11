@@ -26,3 +26,7 @@ jobs:
           VERSION=$(node -p "require('./package.json').version")
           npm run build -- --override "{\"version\": \"$VERSION\"}"
 
+      - name: Publish extension
+        env:
+          MARKETPLACE_PAT: ${{ secrets.MARKETPLACE_PAT }}
+        run: npm run publish:extension -- --token "$MARKETPLACE_PAT" --no-prompt
