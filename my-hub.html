@@ -1,0 +1,38 @@
+<!--
+  This file is copied from
+  https://learn.microsoft.com/en-us/azure/devops/extend/get-started/node?view=azure-devops
+  and is added here, so we can test our first ADO extension is publishing and installing correctly
+  before we start development fully.
+-->
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js"></script>
+    <script>
+        window.requirejs.config({
+            enforceDefine: true,
+            paths: {
+                'SDK': './lib/SDK.min'
+            }
+        });
+        window.requirejs(['SDK'], function (SDK) {
+            SDK.init();
+            SDK.ready().then(function () {
+                document.getElementById("name").innerText = SDK.getUser().displayName;
+            });
+        });
+    </script>
+    <style>
+        body {
+            background-color: rgb(0, 67, 117);
+            color: white;
+            margin: 10px;
+            font-family: "Segoe UI VSS (Regular)","-apple-system",BlinkMacSystemFont,"Segoe UI",sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello, <span id="name"></span></h1>
+</body>
+</html>

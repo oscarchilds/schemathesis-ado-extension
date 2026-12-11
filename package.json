@@ -1,0 +1,28 @@
+{
+  "name": "schemathesis-report-publisher",
+  "version": "0.0.1",
+  "description": "A custom task for use inside a ADO Pipeline that consumes Schemathesis HTML reports and displays them as custom tabs on a Pipeline summary page.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "build": "tfx extension create"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oscarchilds/schemathesis-ado-extension.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/oscarchilds/schemathesis-ado-extension/issues"
+  },
+  "homepage": "https://github.com/oscarchilds/schemathesis-ado-extension#readme",
+  "dependencies": {
+    "azure-devops-extension-sdk": "^5.0.0"
+  },
+  "devDependencies": {
+    "tfx-cli": "^0.24.2"
+  }
+}
