@@ -29,4 +29,4 @@ jobs:
       - name: Publish extension
         env:
           MARKETPLACE_PAT: ${{ secrets.MARKETPLACE_PAT }}
-        run: npm run publish:extension -- --token "$MARKETPLACE_PAT" --no-prompt
+        run: npm run publish -- --token "$MARKETPLACE_PAT" --no-prompt
